@@ -44,10 +44,10 @@ It runs fully on an open-weights model (**Qwen2.5-3B-Instruct** via Hugging Face
 
 ## Running
 
-Open `research_agent.ipynb` in Google Colab (a T4 GPU is enough) and run all cells. The first cell installs `transformers`, `accelerate`, `torch` and `arxiv`.
+Open `research_agent.ipynb` in Google Colab (a T4 GPU is enough) and run all cells. The first cell installs the dependencies; to run it locally, install them with `pip install -r requirements.txt`.
 
 `docs/report.pdf` (in Serbian) covers the problem analysis, sub-problems, failure modes and evaluation.
 
-## Authors
+## Author
 
-Team project for the *Deep Learning* course at the School of Computing (RAF), Belgrade: **Vasilije Lupšić** and **Luka Savić**.
+**Vasilije Lupšić**. Built as part of the *Deep Learning* course at the School of Computing (RAF), Belgrade.
